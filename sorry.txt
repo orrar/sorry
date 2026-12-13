@@ -1,6 +1,6 @@
 #profile-title: Sorry vpn
 #profile-update-interval: 1h
-#subscription-userinfo: upload=0; download=9634698736256; total=0; expire=0
+#subscription-userinfo: upload=0; download=0; total=0; expire=0
 #Support-Url: https://t.me/@CMEPTHIK_B_ADY
 #Announce: лучший впн для удобного пользования 
 Телеграм👉 @CMEPTHIK_B_ADY
