@@ -2,7 +2,7 @@
 #profile-update-interval: 1h
 #subscription-userinfo: upload=0; download=0; total=0; expire=0
 #Support-Url: https://t.me/@CMEPTHIK_B_ADY
-#Announce: лучший впн для удобного пользования 
+#Announce: Не работает VPN? нажми 🔄 для выбора лучшего сервера нажмите 🕘 и выбираете там где меньше всего МС
 Телеграм👉 @CMEPTHIK_B_ADY
 #profile-web-page-url: @CMEPTHIK_B_ADY
 #providerid RFthi9YM
