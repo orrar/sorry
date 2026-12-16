@@ -1,6 +1,6 @@
 #profile-title: Sorry vpn
 #profile-update-interval: 1h
-#subscription-userinfo: upload=0; download=0; total=0; expire=0
+#subscription-userinfo: upload=0; download=8374; total=0; expire=0
 #Announce: Не работает VPN? нажми 🔄 для выбора лучшего сервера нажмите 🕘 и выбираете там где меньше всего МС
 Телеграм👉 @YMRY_OD1N
 #profile-web-page-url: @YMRY_OD1N
