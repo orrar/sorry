@@ -8,7 +8,7 @@
 #hide-settings: 1
 
 Германия⚡
-vless://b2393f8c-f7ac-40e6-b0bf-4f5f26ccc091@104.167.24.165:8443?flow=xtls-rprx-vision&encryption=none&security=reality&sni=avoro104.maxleshax.icu&fp=firefox&pbk=vZ22ThhkpXUd5-tY-v5TTrouLHjgYYmeQgqeLt7HRz0&type=tcp&headerType=none#%F0%9F%87%A9%F0%9F%87%AA%20Germany%2039
+vless://b2393f8c-f7ac-40e6-b0bf-4f5f26ccc091@104.167.24.165:8443?flow=xtls-rprx-vision&encryption=none&security=reality&sni=avoro104.maxleshax.icu&fp=firefox&pbk=vZ22ThhkpXUd5-tY-v5TTrouLHjgYYmeQgqeLt7HRz0&type=tcp&headerType=none#%F0%9F%87%A9%F0%9F%87%AA%20%D0%93%D0%B5%D1%80%D0%BC%D0%B0%D0%BD%D0%B8%D1%8F%E2%9A%A1
 
 Нидерланды⚡
 vless://282b2515-01a8-4e1d-8266-c9207c0bf325@89.105.210.112:11443?flow=xtls-rprx-vision&encryption=none&security=reality&sni=141.0.187.27&fp=firefox&pbk=ifZk88fwSuaM-5NYcS2wXeJ3Ieojkj-T0zcuFT7PBkU&sid=cafbe8d6d681140d&type=tcp&headerType=none#%F0%9F%87%B3%F0%9F%87%B1%20%D0%9D%D0%B8%D0%B4%D0%B5%D1%80%D0%BB%D0%B0%D0%BD%D0%B4%D1%8B%20%E2%9A%A1
