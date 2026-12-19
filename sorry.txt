@@ -1,22 +1,15 @@
 #profile-title: Sorry vpn
 #profile-update-interval: 1h
-#subscription-userinfo: upload=0; download=8654480; total=0; expire=0
+#subscription-userinfo: upload=0; download=678654480; total=0; expire=0
 #Announce: Не работает VPN? нажми 🔄 для выбора лучшего сервера нажмите 🕘 и выбираете там где меньше всего МС
 Телеграм👉 @YMRY_OD1N
 #profile-web-page-url: @YMRY_OD1N
 #providerid RFthi9YM
 #hide-settings: 1
 
-vless://66dc59f1-865a-463e-a50f-f4e894371ca5@alias.clainarenos.cfd:443?encryption=none&security=reality&sni=alias.clainarenos.cfd&fp=chrome&pbk=qOIJ4u9je1xZK8zYhvaHK-3k2UaeDOqqdGi8H2Knnlk&sid=50dad3db&type=xhttp&mode=auto&path=%2Fapi#%F0%9F%A4%96%20Gemini
+vless://547b0dfa-58f8-4e5a-b87a-bf41d5be4672@212.46.33.88:443?flow=xtls-rprx-vision&encryption=none&security=reality&sni=slowkd.sadiepinki.com&fp=firefox&pbk=z37XIezsPyfMgmdXyFd9qT4C4maDAs1OcRt-wfyrXVo&sid=9c2378562188c3cb&type=tcp&headerType=none#%D0%9D%D0%B8%D0%B4%D0%B5%D1%80%D0%BB%D0%B0%D0%BD%D0%B4%D1%8B%20%F0%9F%87%B3%F0%9F%87%B1
 
-hysteria2://8f8fff16-da19-4ad6-afe9-3d762806b15d@timber.cloudapp.info:443?security=tls&fm=%7B%7D&sni=timber.cloudapp.info#%F0%9F%87%B5%F0%9F%87%B1%20%D0%9F%D0%BE%D0%BB%D1%8C%D1%88%D0%B0%20%E2%84%961
+vless://e7d39bf9-f54a-4105-a5c1-739d67b63362@upload.appstop.link:443?flow=xtls-rprx-vision&encryption=none&security=reality&sni=upload.appstop.link&fp=chrome&pbk=VY7OrW9bT1wY2YEzVoxKl-dgZSjMjA4RLZII6uXzKxE&sid=e1f9f88c01d9a741&type=tcp&headerType=none#%F0%9F%87%A9%F0%9F%87%AA%20%D0%93%D0%B5%D1%80%D0%BC%D0%B0%D0%BD%D0%B8%D1%8F
 
-vless://8f8fff16-da19-4ad6-afe9-3d762806b15d@152.234.249.223:443?flow=xtls-rprx-vision&encryption=none&security=reality&sni=77.88.8.1&fp=chrome&pbk=XNLYesQrltmOPzhQ141bv3qsVi1PrP86uPrlmuXQ8Uk&sid=5ff9a589&type=tcp&headerType=none#%F0%9F%87%B5%F0%9F%87%B1%20%D0%9F%D0%BE%D0%BB%D1%8C%D1%88%D0%B0%20%E2%84%962
+vless://e506ff8c-b0a4-4d8c-9a98-3b0e0a5c0510@fin-cdn-video1.flightv.online:8443?flow=xtls-rprx-vision&encryption=none&security=reality&sni=deepl.com&fp=chrome&pbk=uI8kH7_DBx7grq8okJ-cd--q2fJOcKMUQMxM3HUmAmM&sid=c170561c46fc81bb&type=tcp&headerType=none#%F0%9F%87%AB%F0%9F%87%AE%20%D0%A4%D0%B8%D0%BD%D0%BB%D1%8F%D0%BD%D0%B4%D0%B8%D1%8F
 
-vless://f00e12ff-78e6-4da6-8f4b-d07a47d67618@ntl.vmagnum.win:8443?flow=xtls-rprx-vision&encryption=none&security=tls&sni=admin.adhara.gripe&alpn=h2&fp=chrome&type=tcp&headerType=none#%F0%9F%87%B3%F0%9F%87%B1%20%D0%9D%D0%B8%D0%B4%D0%B5%D1%80%D0%BB%D0%B0%D0%BD%D0%B4%D1%8B%20%E2%84%961
-
-vless://8b90877a-1ec2-462a-a8b8-0b56bb92c153@user1.appstop.link:8443?encryption=none&security=reality&sni=user1.appstop.link&fp=chrome&pbk=qwWVzpasDBoJmPK53Rw02cAdbY9ayCwkxA63oeMShQg&sid=2d1d83bf4df4964b&type=grpc&mode=gun&authority=&serviceName=stats#%F0%9F%87%B3%F0%9F%87%B1%20%D0%9D%D0%B8%D0%B4%D0%B5%D1%80%D0%BB%D0%B0%D0%BD%D0%B4%D1%8B%20%E2%84%962
-
-vless://e7d39bf9-f54a-4105-a5c1-739d67b63362@upload.appstop.link:443?flow=xtls-rprx-vision&encryption=none&security=reality&sni=upload.appstop.link&fp=chrome&pbk=VY7OrW9bT1wY2YEzVoxKl-dgZSjMjA4RLZII6uXzKxE&sid=e1f9f88c01d9a741&type=tcp&headerType=none#%F0%9F%87%A9%F0%9F%87%AA%20%D0%93%D0%B5%D1%80%D0%BC%D0%B0%D0%BD%D0%B8%D1%8F%20%E2%84%962
-
-vless://d9149335-03b0-4eed-9faf-141f35ea0883@nl11.stroyhousemsk.com:443?flow=xtls-rprx-vision&encryption=none&security=reality&sni=nl11.stroyhousemsk.com&fp=chrome&pbk=5fUFolNR9BDJYpjloJGX4mAu6JGDnJ5XEm0F-xJxvWg&sid=55dac7b5814df4e0&spx=%2F&type=tcp&headerType=none#%F0%9F%87%AA%F0%9F%87%BA%20%D0%9E%D0%B1%D1%85%D0%BE%D0%B4%20%E2%84%961
