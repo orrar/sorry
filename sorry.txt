@@ -16,3 +16,4 @@ vless://00000000-0000-0000-0000-000000000000@0.0.0.0:1?encryption=none&security=
 vless://00000000-0000-0000-0000-000000000000@0.0.0.0:1?encryption=none&security=none&type=tcp#я считаю что нужно продвигаться а не просто делать впн
 vless://00000000-0000-0000-0000-000000000000@0.0.0.0:1?encryption=none&security=none&type=tcp#и не чего не получать в замен
 vless://00000000-0000-0000-0000-000000000000@0.0.0.0:1?encryption=none&security=none&type=tcp#Подписка живёт сколько может дальше обновлять не буду
+vless://00000000-0000-0000-0000-000000000000@0.0.0.0:1?encryption=none&security=none&type=tcp#Пока
